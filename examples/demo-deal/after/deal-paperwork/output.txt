@@ -1,0 +1,14 @@
+Owlhour -> Brightwater Supply: Ready to send, but not the contract
+
+CFO page   ready       $4,200 a month today, $2,100 with the agent. Paid back in month 3, $18,560 up after year 1.
+Security   ready       12 questions: 11 are in your files, 0 somebody told us, 1 you don't have yet, 0 still to ask.
+Their form ready       10 of 10 questions answered.
+Price      ready       A: $1,500 in a normal month, $2,140 in the busiest. B: $1,680 in a normal month, $2,499 in the busiest.
+Pilot      ready       180 of 200 replies, decision on 29 January 2027.
+Contract   checked     The 6 lines: 2 there, 1 half there, 3 missing. Fix those before you send it.
+
+Look again:
+  - Sentry: you say it sees "Error details, no ticket text". Open package.json:6, src/agent.ts:2 and read what is really sent.
+  - Price, option B: in the busiest month it reaches the ceiling and stops at 1,666 of 1,840. Tell them now, or raise the ceiling.
+
+Open ./deal-paperwork/report.html

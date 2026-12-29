@@ -1,0 +1,11 @@
+n,question,answer,where it's written,answered
+1,Is customer data used to train machine learning models?,"No. We don't train on it, and our suppliers may not either.",Written in: Our contract,yes
+2,List all subprocessors with location.,"Two companies: Anthropic writes the replies, Amazon Web Services stores the data in Ireland.",Written in: Privacy policy,yes
+3,What is your data retention period?,"ASK Ana: the contract says 90 days, the privacy policy says 30",,no
+4,Do you hold a current SOC 2 Type II report?,"No, not yet. We don't have a SOC 2 report. What we're doing: . Until then: These 12 answers, and our last trick test on request.",,yes
+5,Describe protections against prompt injection.,We tested 6 hidden instructions on 20 December 2026. One worked: white text inside a PDF. We fixed it the next day and ran all 6 again. None worked.,"Written in: Trick test, 20 December 2026, on request",yes
+6,Can actions taken by the AI be audited?,"Yes. For every action: the time, the ticket, what it read, what it wrote and who approved it. Kept for 12 months.","Written in: Security notes, on request",yes
+7,Is there a mechanism to suspend the AI immediately?,"Settings, Agent, Pause. Any of your admins can press it. New replies stop within 10 seconds.","Written in: Security notes, on request",yes
+8,What is your breach notification window?,ASK Ana,,no
+9,Is MFA enforced for staff with production access?,"Yes. Two people have production access, Ana and Tom, both with a hardware key.","Written in: Security notes, on request",yes
+10,Do you carry cyber insurance? State the limit.,ASK Ana,,no

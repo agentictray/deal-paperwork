@@ -1,0 +1,55 @@
+{
+  "companies": [
+    {
+      "name": "Anthropic",
+      "does": "AI model",
+      "at": [
+        "package.json:4",
+        "src/agent.ts:1"
+      ]
+    },
+    {
+      "name": "AWS",
+      "does": "hosting or storage",
+      "at": [
+        "package.json:5"
+      ]
+    },
+    {
+      "name": "Sentry",
+      "does": "error reports",
+      "at": [
+        "package.json:6",
+        "src/agent.ts:2"
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "question": "log",
+      "what": "a log of what it did",
+      "at": [
+        "src/agent.ts:14"
+      ]
+    },
+    {
+      "question": "person",
+      "what": "a person says yes",
+      "at": [
+        "src/agent.ts:8",
+        "src/agent.ts:13"
+      ]
+    },
+    {
+      "question": "stop",
+      "what": "an off switch",
+      "at": [
+        "src/agent.ts:11"
+      ]
+    }
+  ],
+  "nothing_for": [
+    "deleting a client's data",
+    "how long data stays"
+  ]
+}

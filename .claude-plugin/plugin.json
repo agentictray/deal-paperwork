@@ -1,0 +1,20 @@
+{
+  "name": "deal-paperwork",
+  "version": "1.0.1",
+  "description": "You sell AI to companies. This writes the papers they ask for before they sign: the page for the CFO, the security answers, the price, the pilot and a contract check.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/deal-paperwork",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "b2b-sales",
+    "security-questionnaire",
+    "pricing",
+    "pilot",
+    "contract",
+    "business-case"
+  ]
+}

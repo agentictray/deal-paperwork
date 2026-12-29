@@ -1,0 +1,8 @@
+{
+  "name": "owlhour-agent",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.0.0",
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@sentry/node": "^10.0.0"
+  }
+}

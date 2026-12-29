@@ -1,0 +1,11 @@
+n,question
+1,Is customer data used to train machine learning models?
+2,List all subprocessors with location.
+3,What is your data retention period?
+4,Do you hold a current SOC 2 Type II report?
+5,Describe protections against prompt injection.
+6,Can actions taken by the AI be audited?
+7,Is there a mechanism to suspend the AI immediately?
+8,What is your breach notification window?
+9,Is MFA enforced for staff with production access?
+10,Do you carry cyber insurance? State the limit.

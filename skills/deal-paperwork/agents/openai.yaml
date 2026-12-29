@@ -1,0 +1,4 @@
+interface:
+  display_name: "deal-paperwork"
+  short_description: "The papers a company needs before it buys your AI"
+  default_prompt: "Use $deal-paperwork on this deal and write what they need to sign."

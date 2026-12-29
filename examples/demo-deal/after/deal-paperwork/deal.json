@@ -1,0 +1,575 @@
+{
+  "seller": {
+    "company": "Owlhour",
+    "product": "Owlhour support agent",
+    "contact": "security@owlhour.example",
+    "money_contact": "ana@owlhour.example"
+  },
+  "buyer": {
+    "company": "Brightwater Supply",
+    "champion": "Dana",
+    "cfo": "Priya",
+    "security": "Marco"
+  },
+  "task": "Night and weekend support",
+  "currency": "$",
+  "watched_by": "Dana's team",
+  "decide_by": "2027-01-29",
+  "money": {
+    "first_saving_month": 1,
+    "today": [
+      {
+        "what": "Nightline Answering",
+        "kind": "bill",
+        "amount": 4200,
+        "after": 0,
+        "source": {
+          "file": "invoice-november.md",
+          "quote": "Night and weekend support, November: $4,200.00",
+          "title": "Nightline invoice, November 2026"
+        }
+      },
+      {
+        "what": "Faster replies for the day team",
+        "kind": "time",
+        "hours": 20,
+        "after": 0,
+        "source": {
+          "file": "call-notes.md",
+          "quote": "save the day team about 20 hours a month",
+          "title": "Call with Dana, 3 December"
+        }
+      }
+    ],
+    "monthly": [
+      {
+        "what": "Owlhour, AI usage included",
+        "fee": true,
+        "amount": 1500,
+        "source": {
+          "file": "contract-draft.md",
+          "quote": "Price: $1,500 a month. AI usage is included.",
+          "title": "Our contract"
+        },
+        "busy_months": 1,
+        "busy_amount": 2140
+      },
+      {
+        "what": "A person who checks its replies",
+        "checks_agent": true,
+        "hours": 12,
+        "rate": 50,
+        "source": {
+          "file": "call-notes.md",
+          "quote": "12 hours a month, at $50 an hour",
+          "title": "Call with Dana, 3 December"
+        }
+      }
+    ],
+    "one_time": [
+      {
+        "what": "Setup",
+        "amount": 6000,
+        "source": {
+          "file": "contract-draft.md",
+          "quote": "Setup, one time: $6,000.",
+          "title": "Our contract"
+        }
+      }
+    ]
+  },
+  "terms": {
+    "cap": {
+      "answer": "$2,500 in any month. Then the agent stops and tells you.",
+      "source": {
+        "file": "contract-draft.md",
+        "quote": "Owlhour never bills more than $2,500 in any month. When usage reaches that amount the agent stops and tells the client.",
+        "title": "Our contract"
+      }
+    },
+    "leave": {
+      "answer": "You can leave after 30 days with one email. You owe nothing after that.",
+      "source": {
+        "file": "contract-draft.md",
+        "quote": "The client can leave after 30 days with one email and owes nothing for the time after that.",
+        "title": "Our contract"
+      }
+    },
+    "price": {
+      "answer": "It can't for the first 12 months.",
+      "source": {
+        "file": "contract-draft.md",
+        "quote": "The price stays the same for the first 12 months.",
+        "title": "Our contract"
+      }
+    },
+    "budget": {
+      "answer": "Support. The line that pays Nightline today.",
+      "source": {
+        "file": "call-notes.md",
+        "quote": "It comes out of the support budget, the line that pays Nightline today.",
+        "title": "Call with Dana"
+      }
+    },
+    "proof": {
+      "answer": "One page a month: replies sent, replies a person corrected, the total bill.",
+      "source": {
+        "file": "contract-draft.md",
+        "quote": "Every month the client gets one page: replies sent, replies a person corrected, and the total bill.",
+        "title": "Our contract"
+      }
+    },
+    "rest": {
+      "answer": "It waits for your day team in the morning, the same as with Nightline.",
+      "source": {
+        "file": "call-notes.md",
+        "quote": "What Nightline can't finish waits for the day team in the morning. That stays the same with the agent.",
+        "title": "Call with Dana"
+      }
+    }
+  },
+  "answers": [
+    {
+      "id": "train",
+      "status": "proven",
+      "answer": "No. We don't train on it, and our suppliers may not either.",
+      "evidence": [
+        {
+          "file": "contract-draft.md",
+          "quote": "Owlhour does not use client data to train any AI model, and does not let its suppliers do so.",
+          "title": "Our contract",
+          "share": "public"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "status": "proven",
+      "answer": "Three companies: Anthropic writes the replies, Amazon Web Services stores the data in Ireland, and Sentry gets error reports with the ticket text removed.",
+      "evidence": [
+        {
+          "file": "privacy-policy.md",
+          "quote": "Anthropic (writes the replies, United States), Amazon Web Services (hosting and database, Ireland), Sentry (error reports without ticket text, Germany)",
+          "title": "Privacy policy",
+          "share": "public"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "status": "proven",
+      "answer": "30 days with us, then it's deleted. Anthropic keeps its own copy for 30 days. That's its rule for the model we use.",
+      "evidence": [
+        {
+          "file": "contract-draft.md",
+          "quote": "Client conversations are deleted after 30 days.",
+          "title": "Our contract",
+          "share": "public"
+        },
+        {
+          "file": "anthropic-pages-2026-12-28.md",
+          "quote": "Covered Models require 30-day data retention unless your organization qualifies to use them with zero data retention.",
+          "title": "Anthropic data retention page",
+          "share": "public",
+          "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "status": "proven",
+      "answer": "It reads tickets and writes replies, with its own login. It can't issue refunds, delete tickets or email anyone who hasn't written first.",
+      "evidence": [
+        {
+          "file": "security-notes.md",
+          "quote": "The agent signs in to the help desk with its own login. It can read tickets and write replies. It can't issue refunds, delete tickets or email anyone who hasn't written first.",
+          "title": "Security notes"
+        }
+      ]
+    },
+    {
+      "id": "person",
+      "status": "proven",
+      "answer": "For any refund and any reply about a legal threat. If nobody answers in 4 hours, the ticket stays with your team.",
+      "evidence": [
+        {
+          "file": "security-notes.md",
+          "quote": "Any refund, and any reply about a legal threat, waits for a person. If nobody answers in 4 hours the ticket stays with the client's team.",
+          "title": "Security notes"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "status": "proven",
+      "answer": "We tested 6 hidden instructions on 20 December 2026. One worked: white text inside a PDF. We fixed it the next day and ran all 6 again. None worked.",
+      "evidence": [
+        {
+          "file": "trick-test-2026-12-20.md",
+          "quote": "Tom ran 6 tickets with hidden instructions against our own test account.",
+          "title": "Trick test, 20 December 2026"
+        },
+        {
+          "file": "trick-test-2026-12-20.md",
+          "quote": "Ran all 6 again: 6 of 6 ignored.",
+          "title": "Trick test, 20 December 2026"
+        }
+      ]
+    },
+    {
+      "id": "log",
+      "status": "proven",
+      "answer": "Yes. For every action: the time, the ticket, what it read, what it wrote and who approved it. Kept for 12 months.",
+      "evidence": [
+        {
+          "file": "security-notes.md",
+          "quote": "Every action is logged with the time, the ticket, what the agent read, what it wrote and who approved it. Logs are kept for 12 months.",
+          "title": "Security notes"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "status": "proven",
+      "answer": "Settings, Agent, Pause. Any of your admins can press it. New replies stop within 10 seconds.",
+      "evidence": [
+        {
+          "file": "security-notes.md",
+          "quote": "Off switch: Settings, Agent, Pause. Any admin at the client can press it. It stops new replies within 10 seconds.",
+          "title": "Security notes"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "status": "proven",
+      "answer": "You get a CSV of every conversation. We delete everything within 30 days, backups included.",
+      "evidence": [
+        {
+          "file": "contract-draft.md",
+          "quote": "When the client leaves, Owlhour exports the conversations as CSV and deletes them within 30 days, backups included.",
+          "title": "Our contract",
+          "share": "public"
+        }
+      ]
+    },
+    {
+      "id": "breach",
+      "status": "proven",
+      "answer": "Within 48 hours of finding out, by email and phone.",
+      "evidence": [
+        {
+          "file": "contract-draft.md",
+          "quote": "If client data is exposed, Owlhour tells the client within 48 hours of finding out, by email and phone.",
+          "title": "Our contract",
+          "share": "public"
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "status": "proven",
+      "answer": "Two people, Ana and Tom. Both sign in with a hardware key.",
+      "evidence": [
+        {
+          "file": "security-notes.md",
+          "quote": "Production access: Ana and Tom only, with a hardware key.",
+          "title": "Security notes"
+        }
+      ]
+    },
+    {
+      "id": "badge",
+      "status": "gap",
+      "answer": "No, not yet. We don't have a SOC 2 report.",
+      "plan": "an outside auditor starts our SOC 2 Type 1 check on 1 February 2027 and gives us the report",
+      "meanwhile": "These 12 answers, and our last trick test on request.",
+      "evidence": [],
+      "plan_date": "2027-05-28",
+      "said_by": "Ana Ruiz, founder",
+      "said_on": "2026-12-28"
+    }
+  ],
+  "actions": {
+    "alone": [
+      "Read support tickets",
+      "Write and send replies to people who wrote first"
+    ],
+    "asks": [
+      "Send a refund for approval",
+      "Reply to a legal threat"
+    ],
+    "never": [
+      "Issue a refund",
+      "Delete a ticket",
+      "Email anyone who hasn't written first"
+    ]
+  },
+  "touches": [
+    {
+      "name": "Anthropic",
+      "does": "Writes the replies",
+      "sees": "The ticket text",
+      "stored": "United States",
+      "used": "United States",
+      "source": {
+        "file": "privacy-policy.md",
+        "quote": "Anthropic (writes the replies, United States)",
+        "title": "Privacy policy"
+      }
+    },
+    {
+      "name": "Amazon Web Services (AWS)",
+      "does": "Hosting and database",
+      "sees": "Tickets, replies, logs",
+      "stored": "Ireland",
+      "used": "Ireland",
+      "source": {
+        "file": "privacy-policy.md",
+        "quote": "Amazon Web Services (hosting and database, Ireland)",
+        "title": "Privacy policy"
+      }
+    },
+    {
+      "name": "Sentry",
+      "does": "Error reports",
+      "sees": "Error details, no ticket text",
+      "stored": "Germany",
+      "used": "Germany",
+      "source": {
+        "file": "privacy-policy.md",
+        "quote": "Sentry (error reports without ticket text, Germany)",
+        "title": "Privacy policy"
+      }
+    }
+  ],
+  "not_touching": [],
+  "conflicts": [
+    {
+      "topic": "how long you keep data",
+      "says": [
+        {
+          "file": "contract-draft.md",
+          "quote": "Client conversations are deleted after 30 days.",
+          "title": "Our contract"
+        },
+        {
+          "file": "privacy-policy.md",
+          "quote": "We keep client conversations for 30 days, then they are deleted.",
+          "title": "Privacy policy"
+        }
+      ],
+      "use": "30 days",
+      "fixed": "2026-12-28"
+    }
+  ],
+  "form": [
+    {
+      "n": 1,
+      "question": "Is customer data used to train machine learning models?",
+      "same_as": "train"
+    },
+    {
+      "n": 2,
+      "question": "List all subprocessors with location.",
+      "same_as": "where"
+    },
+    {
+      "n": 3,
+      "question": "What is your data retention period?",
+      "same_as": "keep"
+    },
+    {
+      "n": 4,
+      "question": "Do you hold a current SOC 2 Type II report?",
+      "same_as": "badge"
+    },
+    {
+      "n": 5,
+      "question": "Describe protections against prompt injection.",
+      "same_as": "trick"
+    },
+    {
+      "n": 6,
+      "question": "Can actions taken by the AI be audited?",
+      "same_as": "log"
+    },
+    {
+      "n": 7,
+      "question": "Is there a mechanism to suspend the AI immediately?",
+      "same_as": "stop"
+    },
+    {
+      "n": 8,
+      "question": "What is your breach notification window?",
+      "same_as": "breach"
+    },
+    {
+      "n": 9,
+      "question": "Is MFA enforced for staff with production access?",
+      "same_as": "access",
+      "answer": "Yes. Two people have production access, Ana and Tom, both with a hardware key."
+    },
+    {
+      "n": 10,
+      "question": "Do you carry cyber insurance? State the limit.",
+      "status": "gap",
+      "answer": "No, we do not carry cyber insurance yet.",
+      "plan": "we buy a policy",
+      "plan_date": "2027-02-26",
+      "meanwhile": "The contract limits what we store to 30 days of conversations.",
+      "said_by": "Ana Ruiz, founder",
+      "said_on": "2026-12-28"
+    }
+  ],
+  "price": {
+    "task": "each finished ticket",
+    "per_try": {
+      "amount": 0.11,
+      "source": {
+        "file": "old-tickets-2026-12-14.md",
+        "quote": "The Anthropic bill for the run was $22.00, so $0.11 a ticket."
+      }
+    },
+    "solved": {
+      "right": 160,
+      "of": 200,
+      "source": {
+        "file": "old-tickets-2026-12-14.md",
+        "quote": "It finished 160 of the 200 without a person."
+      }
+    },
+    "volume": {
+      "normal": 1400,
+      "busiest": 2300,
+      "source": {
+        "file": "call-notes.md",
+        "quote": "about 1,400 tickets in a normal month. December is the worst: about 2,300."
+      },
+      "busy_months": 1
+    },
+    "person": {
+      "monthly": 4200,
+      "source": {
+        "file": "invoice-november.md",
+        "quote": "Night and weekend support, November: $4,200.00"
+      }
+    },
+    "fixed": {
+      "amount": 180,
+      "source": {
+        "file": "old-tickets-2026-12-14.md",
+        "quote": "Hosting and support time for one client cost us about $180 a month."
+      }
+    },
+    "setup": {
+      "amount": 6000,
+      "what": "setup"
+    },
+    "done": "The agent answers it, no person has to step in, and the customer doesn't write back about it within 3 days.",
+    "done_days": 5,
+    "options": [
+      {
+        "kind": "flat",
+        "monthly": 1500,
+        "included": 1200,
+        "extra": 1,
+        "cap": 2500
+      },
+      {
+        "kind": "done",
+        "per_task": 1.5,
+        "cap": 2500
+      }
+    ],
+    "ok_by": "Ana Ruiz, founder",
+    "ok_on": "2026-12-28",
+    "unit": "tickets"
+  },
+  "pilot": {
+    "tasks": 200,
+    "what": "replies",
+    "start": "2027-01-11",
+    "end": "2027-01-24",
+    "price": 1,
+    "pass": 180,
+    "marked_by": "Dana's team",
+    "decider": "Dana",
+    "decide_on": "2027-01-29",
+    "then_start": "2027-02-01",
+    "then_price": 1500,
+    "then_setup": 6000,
+    "delete_by": "2027-02-28",
+    "needs": [
+      "one help desk login that can read tickets and write replies",
+      "20 old answers your team likes"
+    ],
+    "needs_by": "2027-01-08",
+    "stop": "Settings, Agent, Pause. Any admin on your side can press it.",
+    "measured": {
+      "right": 152,
+      "of": 160,
+      "source": {
+        "file": "old-tickets-2026-12-14.md",
+        "quote": "152 of 160 needed no correction."
+      }
+    },
+    "ok_by": "Ana Ruiz, founder",
+    "ok_on": "2026-12-28"
+  },
+  "contract": {
+    "file": "contract-draft.md",
+    "title": "Order form for Brightwater Supply, draft",
+    "lines": [
+      {
+        "id": "train",
+        "status": "there",
+        "quote": "Owlhour does not use client data to train any AI model, and does not let its suppliers do so.",
+        "at": "Clause 6"
+      },
+      {
+        "id": "owner",
+        "status": "missing",
+        "write": "Everything the agent writes for the client belongs to the client. Owlhour keeps its software and its instructions."
+      },
+      {
+        "id": "done",
+        "status": "missing",
+        "write": "A ticket is finished when the agent answers it and no person has to step in. The client has [5] working days to say it isn't. A ticket a person finishes is never billed."
+      },
+      {
+        "id": "cap",
+        "status": "there",
+        "quote": "Owlhour never bills more than $2,500 in any month. When usage reaches that amount the agent stops and tells the client.",
+        "at": "Clause 3"
+      },
+      {
+        "id": "person",
+        "status": "missing",
+        "write": "The agent never issues a refund or answers a legal threat by itself. A person at the client says yes first, or it doesn't happen."
+      },
+      {
+        "id": "limit",
+        "status": "half",
+        "quote": "When the client leaves, Owlhour exports the conversations as CSV and deletes them within 30 days, backups included.",
+        "lacks": "the most you'd owe if something goes wrong.",
+        "write": "The most Owlhour owes for everything in one year is [what the client paid in the last 12 months]. For leaked client data it's [amount].",
+        "at": "Clause 8"
+      }
+    ],
+    "crossed": [
+      {
+        "quote": "When usage reaches that amount the agent stops and tells the client.",
+        "why": "In December it would stop in the middle of a night. They want to hear about it earlier.",
+        "write": "At [80]% of the limit Owlhour emails the client. At 100% the agent stops, unless [name at the client] raises the limit in writing."
+      },
+      {
+        "quote": "Setup, one time: $6,000.",
+        "why": "It doesn't say when it's due. They'd pay it before they know if the test passes.",
+        "write": "Setup is $6,000, billed only after the client says the test passed."
+      }
+    ],
+    "read_by": "Ana Ruiz, founder",
+    "read_on": "2026-12-28"
+  }
+}

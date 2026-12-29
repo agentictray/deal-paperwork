@@ -1,0 +1,14 @@
+{
+  "name": "deal-paperwork",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "deal-paperwork",
+      "source": "./",
+      "description": "You sell AI to companies. This writes the papers they ask for before they sign."
+    }
+  ]
+}
